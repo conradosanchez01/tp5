@@ -17,3 +17,20 @@ function esAliado(x, y)
 
 console.log("Aliados de batman:");
 console.log(run(esAliado("batman", A), A));
+
+
+function esEnemigo(x, y) 
+{
+    return or(
+        and(eq(x,"batman"), eq(y,"joker")),
+        and(eq(x,"spiderman"), eq(y,"green goblin")),
+        and(eq(x,"superman"), eq(y,"lex luthor"))
+    );
+}
+
+  console.log("Enemigos de superman:");
+    console.log(run(esEnemigo("superman", E), E));
+
+
+
+    
