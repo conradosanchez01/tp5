@@ -33,4 +33,17 @@ function esEnemigo(x, y)
 
 
 
-    
+     function esMentor(x, y) 
+    {
+        return or(
+            and(eq(x, "batman"),eq(y,"robin")),
+            and(eq(x, "iron man"),eq(y,"spiderman"))
+        );
+    }
+
+        console.log("Mentor de spiderman:");
+    console.log(run(esMentor(M, "spiderman"), M));
+
+
+        console.log("Todos los pares heroe-aliado:");
+    console.log(run (esAliado (H, A), [H, A]));
