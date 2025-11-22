@@ -14,3 +14,6 @@ function esAliado(x, y)
         and(eq(x, "wonder woman"), eq(y, "superman"))
     );
 }
+
+console.log("Aliados de batman:");
+console.log(run(esAliado("batman", A), A));
